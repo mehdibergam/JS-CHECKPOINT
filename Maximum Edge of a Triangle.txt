@@ -1,0 +1,4 @@
+function nextEdge(side1, side2) {
+  let a = (side1+side2)-1
+  return a
+}
